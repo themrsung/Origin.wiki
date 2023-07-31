@@ -8,7 +8,7 @@ All vectors and its derivative types are immutable, and require re-instantiation
 
 # Vector2
 [Vector2](https://github.com/themrsung/Origin/blob/master/src/main/java/civitas/celestis/math/vector/Vector2.java)
-if a two-dimensional vector with components `x` and `y`.
+is a two-dimensional vector with components `x` and `y`.
 
 ## Rotation
 To rotate a 2D vector, simply specify an angle of rotation in radians.
